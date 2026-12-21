@@ -78,6 +78,7 @@
 ## Newsletter & Audience Discovery
 *Reach niche audiences through their writers, not their inboxes.*
 
+* [B2B Influencers](https://b2binfluencer.marketing/newsletters/) - Find B2B newsletters by topic and check publishing frequency and past sponsors.
 * [SparkToro](https://sparktoro.com) - Discover what your audience reads, watches, and listens to.
 * [Substack](https://substack.com) - Newsletter platform; excellent for finding niche writers.
 * [Beehiiv](https://www.beehiiv.com) - Newsletter platform with discovery network.
